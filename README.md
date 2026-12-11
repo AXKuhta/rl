@@ -55,4 +55,4 @@ pip install gymnasium stable-retro opencv-python tensorboard
 
 |Double DQN|Double+Dueling DQN|
 |:---|:---|
-|<video src=double_s2.mp4 controls autoplay>|<video src=dueling_s1.mp4 controls autoplay>|
+|<video src=https://github.com/user-attachments/assets/f6cf6285-7e26-4bc3-86ac-02b1ffc4a6a5 controls autoplay>|<video src=https://github.com/user-attachments/assets/1d061188-f6c0-452b-8fa4-c8ef8192e238 controls autoplay>|
