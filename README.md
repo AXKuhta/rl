@@ -55,14 +55,5 @@ pip install gymnasium stable-retro opencv-python tensorboard
 - Две с double dqn и сидами 1,2
 - Две с double dqn + dueling dqn и сидами 1,2
 
-
-
-
-
-
-
-
-
-
-
+![Игровые очки за эпизод](plots/rewards.png)
 
