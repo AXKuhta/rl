@@ -60,3 +60,11 @@ pip install gymnasium stable-retro opencv-python tensorboard
 Вариант с Double + Dueling DQN начал осмысленно играть раньше в процессе обучения и вышел в итоге на лучший результат в тех же двух сидах.
 
 Каждая сеть обучалась ~10 часов реального времени, с запуском двух сидов параллельно, так что в общей сложности на обучение всех сетей было потрачено только ~20 часов. Было бы полезно проверить ещё больше сидов, однако на запуск более двух за раз не хватало оперативной памяти.
+
+```
+# Запуск обучения
+python3 dqn_galaga.py --total-timesteps 5000000 --target-network-frequency 10000 [--dueling] --seed 1
+
+# Прогон получившейся модели и запись видео
+python3 dqn_galaga.py --eval-only --checkpoint runs/dqn_galaga_dueling__s2__1796797540/checkpoints/best.pt --eval-episodes 5 --video-path dueling_s2.mp4
+```
