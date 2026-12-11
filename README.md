@@ -1,6 +1,10 @@
 
 ## Агент для игры в Galaga (1981)
 
+|Double DQN|Double+Dueling DQN|
+|:---|:---|
+|https://github.com/user-attachments/assets/845ef42c-64d8-4488-9e87-7b035d1b74f2|https://github.com/user-attachments/assets/a06f1fb7-2abf-4ecb-ab50-ee07656172ed|
+
 В этом репозитории находится gym окружение для аркадной версии игры Galaga (фактически, более сложной версии Space Invaders) + реализация обучения агента играть в неё.
 
 Игра запускается внутри эмулятора аркадных машин FBNeo в составе библиотеки stable-retro и обертка для gym достает из оперативной памяти эмулятора изображение экрана (288x224x3) и очки/жизни. Для запуска нужен дамп с игрой; его можно взять на wowroms.
@@ -51,8 +55,14 @@ pip install gymnasium stable-retro opencv-python tensorboard
 - Две с double dqn и сидами 1,2
 - Две с double dqn + dueling dqn и сидами 1,2
 
-Ниже представлены видео с геймплеем на лучшем из сидов.
 
-|Double DQN|Double+Dueling DQN|
-|:---|:---|
-|<video src=https://github.com/user-attachments/assets/f6cf6285-7e26-4bc3-86ac-02b1ffc4a6a5 controls autoplay>|<video src=https://github.com/user-attachments/assets/1d061188-f6c0-452b-8fa4-c8ef8192e238 controls autoplay>|
+
+
+
+
+
+
+
+
+
+
