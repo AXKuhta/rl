@@ -29,10 +29,10 @@ nn.ReLU(),
 nn.Conv2d(64, 64, kernel_size=3, stride=2),
 nn.ReLU(),
 nn.Flatten(),
-# Далее в параллельном включении следуют одна или две таких головы (обычный или dueling dqn)
+# Далее следует такая голова ЛИБО две головы для dueling dqn
 nn.Linear(2240, 512),
 nn.ReLU(),
-nn.Linear(512, 1),
+nn.Linear(512, 6),
 ```
 
 В качестве награды за шаг используется дельта в очках, срезанная до 1 (нужно, т.к. дельта иногда может получиться очень большой.)
@@ -40,7 +40,7 @@ nn.Linear(512, 1),
 Установка зависимостей:
 
 ```
-pip install gymnasium[atari] stable-retro
+pip install gymnasium stable-retro opencv-python tensorboard
 # + должен быть установлен какой-нибудь вариант torch
 ```
 
